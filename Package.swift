@@ -8,9 +8,9 @@ let package = Package(
         .library(name: "OpenCanCore", targets: ["OpenCanCore"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/apple/swift-nio.git", from: "2.105.3"),
-        .package(url: "https://github.com/apple/swift-nio-ssl.git", from: "2.37.8"),
-        .package(url: "https://github.com/apple/swift-certificates.git", from: "1.21.2"),
+        .package(url: "https://github.com/apple/swift-nio.git", from: "2.106.0"),
+        .package(url: "https://github.com/apple/swift-nio-ssl.git", from: "2.38.1"),
+        .package(url: "https://github.com/apple/swift-certificates.git", from: "1.22.0"),
         .package(url: "https://github.com/apple/swift-crypto.git", from: "5.2.0"),
     ],
     targets: [
